@@ -1,117 +1,209 @@
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-    background:#f4f4f4;
+background:#f4f4f4;
 }
+
+/* Navigation Bar - Flexbox */
 
 header{
-    background:#111;
-    color:white;
-    padding:15px 50px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+padding:20px 40px;
+color:white;
 }
 
-.logo{
-    font-size:28px;
-    font-weight:bold;
+nav{
+display:flex;
+gap:20px;
 }
 
 nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:20px;
+text-decoration:none;
+color:white;
 }
 
+/* Hero Section */
+
 .hero{
-    height:80vh;
-    background:url("pic8.jpg")
-    center/cover;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    color:white;
-    text-align:center;
+height:80vh;
+background:url("pic8.jpg") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
 }
 
 .hero h1{
-    font-size:55px;
+font-size:60px;
 }
 
 .btn{
-    display:inline-block;
-    margin-top:20px;
-    padding:12px 25px;
-    background:#ff4d4d;
-    color:white;
-    text-decoration:none;
-    border-radius:5px;
+padding:12px 25px;
+background:#ff4d4d;
+border:none;
+color:white;
+cursor:pointer;
+margin-top:15px;
 }
 
-.section{
-    padding:50px;
+/* Grid Layout */
+
+.products{
+padding:40px;
 }
 
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
+.title{
+text-align:center;
+margin-bottom:30px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
 }
 
 .card{
-    background:white;
-    border-radius:10px;
-    overflow:hidden;
-    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+background:white;
+padding:15px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+border-radius:10px;
 }
 
 .card img{
-    width:100%;
-    height:250px;
-    object-fit:cover;
+width:100%;
+height:200px;
+object-fit:cover;
 }
 
-.card h3{
-    padding:15px;
+/* Flexbox Layout */
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:40px;
+background:white;
+margin-top:20px;
 }
 
-.card p{
-    padding:0 15px 15px;
+.feature{
+text-align:center;
 }
+
+/* HTML5 API Section */
+
+.location{
+text-align:center;
+padding:40px;
+}
+
+/* Modal */
+
+.modal{
+display:none;
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.6);
+}
+
+.modal-content{
+background:white;
+width:50%;
+margin:10% auto;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.close{
+float:right;
+font-size:30px;
+cursor:pointer;
+}
+
+/* Footer */
 
 footer{
-    background:#111;
-    color:white;
-    text-align:center;
-    padding:15px;
-    margin-top:30px;
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
 }
 
-.contact-form{
-    max-width:600px;
-    margin:auto;
-    background:white;
-    padding:25px;
-    border-radius:10px;
+/* Registration */
+
+.register{
+
+padding:40px;
+background:white;
+margin:30px;
+
 }
 
-.contact-form input,
-.contact-form textarea{
-    width:100%;
-    padding:10px;
-    margin:10px 0;
+.register h2{
+
+text-align:center;
+margin-bottom:20px;
+
 }
 
-.contact-form button{
-    background:#ff4d4d;
-    color:white;
-    border:none;
-    padding:10px 20px;
-    cursor:pointer;
+#regForm{
+
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:auto;
+
+}
+
+#regForm input,
+#regForm select{
+
+padding:10px;
+font-size:16px;
+
+}
+
+#cardContainer{
+
+margin-top:30px;
+display:flex;
+justify-content:center;
+
+}
+
+.user-card{
+
+width:350px;
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.3);
+text-align:center;
+
+}
+
+.user-card img{
+
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+
 }
